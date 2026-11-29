@@ -215,7 +215,7 @@
                 "open_issues": 13,
                 "owner": "kriasoft",
                 "repo": "react-starter-kit",
-                "stars": 23728,
+                "stars": 23729,
                 "topics": [
                   "better-auth",
                   "boilerplate",
@@ -257,7 +257,7 @@
                 "open_issues": 104,
                 "owner": "wasp-lang",
                 "repo": "open-saas",
-                "stars": 16492,
+                "stars": 16501,
                 "topics": [
                   "ai",
                   "authentication",
@@ -338,7 +338,7 @@
                 "open_issues": 19,
                 "owner": "async-labs",
                 "repo": "saas",
-                "stars": 4536,
+                "stars": 4537,
                 "topics": [
                   "aws-s3",
                   "aws-ses",
@@ -420,7 +420,7 @@
                 "open_issues": 36,
                 "owner": "graphile",
                 "repo": "starter",
-                "stars": 1831,
+                "stars": 1832,
                 "topics": [
                   "apollo-client",
                   "eslint",
@@ -455,7 +455,7 @@
                 "open_issues": 7,
                 "owner": "SimonHoiberg",
                 "repo": "saas-template",
-                "stars": 782,
+                "stars": 781,
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:34.117Z"
@@ -735,7 +735,7 @@
                 "open_issues": 15,
                 "owner": "scosman",
                 "repo": "CMSaasStarter",
-                "stars": 2372,
+                "stars": 2373,
                 "topics": [
                   "boilerplate",
                   "cloudflare",
@@ -789,7 +789,7 @@
                 "open_issues": 4,
                 "owner": "ixartz",
                 "repo": "Next-js-Boilerplate",
-                "stars": 13100,
+                "stars": 13101,
                 "topics": [
                   "boilerplate",
                   "boilerplate-code",
@@ -831,7 +831,7 @@
                 "open_issues": 0,
                 "owner": "vercel",
                 "repo": "nextjs-subscription-payments",
-                "stars": 7706,
+                "stars": 7705,
                 "topics": [
                   "nextjs-starter",
                   "stripe-checkout",
@@ -855,10 +855,10 @@
                 "language": "TypeScript",
                 "license": "MIT",
                 "last_commit": "2026-04-15T21:25:58Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "KolbySisk",
                 "repo": "next-supabase-stripe-starter",
-                "stars": 821,
+                "stars": 820,
                 "topics": [
                   "nextjs-starter",
                   "nextjs-template",
@@ -888,7 +888,7 @@
                 "open_issues": 5,
                 "owner": "velobase",
                 "repo": "velobase-harness",
-                "stars": 625,
+                "stars": 624,
                 "topics": [
                   "ai-agent",
                   "ai-saas",
@@ -1086,7 +1086,7 @@
                 "id": 952937903,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T01:18:54Z",
+                "last_commit": "2026-11-29T00:22:30Z",
                 "open_issues": 0,
                 "owner": "techfreaque",
                 "repo": "next-vibe",
@@ -1488,7 +1488,7 @@
                 "open_issues": 274,
                 "owner": "dpgaspar",
                 "repo": "Flask-AppBuilder",
-                "stars": 4960,
+                "stars": 4958,
                 "topics": [
                   "authentication",
                   "crud",
@@ -1760,7 +1760,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:03:10.714Z",
+    "last_updated": "2026-11-29T00:42:59.070Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of SaaS boilerplates (starter kits)",
