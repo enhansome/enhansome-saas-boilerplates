@@ -215,7 +215,7 @@
                 "open_issues": 13,
                 "owner": "kriasoft",
                 "repo": "react-starter-kit",
-                "stars": 23729,
+                "stars": 23728,
                 "topics": [
                   "better-auth",
                   "boilerplate",
@@ -257,7 +257,7 @@
                 "open_issues": 104,
                 "owner": "wasp-lang",
                 "repo": "open-saas",
-                "stars": 16501,
+                "stars": 16508,
                 "topics": [
                   "ai",
                   "authentication",
@@ -338,7 +338,7 @@
                 "open_issues": 19,
                 "owner": "async-labs",
                 "repo": "saas",
-                "stars": 4537,
+                "stars": 4536,
                 "topics": [
                   "aws-s3",
                   "aws-ses",
@@ -735,7 +735,7 @@
                 "open_issues": 15,
                 "owner": "scosman",
                 "repo": "CMSaasStarter",
-                "stars": 2373,
+                "stars": 2374,
                 "topics": [
                   "boilerplate",
                   "cloudflare",
@@ -831,7 +831,7 @@
                 "open_issues": 0,
                 "owner": "vercel",
                 "repo": "nextjs-subscription-payments",
-                "stars": 7705,
+                "stars": 7703,
                 "topics": [
                   "nextjs-starter",
                   "stripe-checkout",
@@ -1044,8 +1044,8 @@
                 "id": 1106969588,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-10T09:25:30Z",
-                "open_issues": 19,
+                "last_commit": "2026-11-29T11:15:23Z",
+                "open_issues": 18,
                 "owner": "Nebutra",
                 "repo": "Nebutra-Sailor",
                 "stars": 5,
@@ -1086,7 +1086,7 @@
                 "id": 952937903,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T00:22:30Z",
+                "last_commit": "2026-11-30T00:54:35Z",
                 "open_issues": 0,
                 "owner": "techfreaque",
                 "repo": "next-vibe",
@@ -1643,7 +1643,7 @@
                 "open_issues": 13,
                 "owner": "rex-9",
                 "repo": "rexone-core",
-                "stars": 13,
+                "stars": 14,
                 "topics": [
                   "clean-architecture",
                   "deepseek-ai",
@@ -1760,7 +1760,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:42:59.070Z",
+    "last_updated": "2026-11-30T01:29:08.899Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of SaaS boilerplates (starter kits)",
