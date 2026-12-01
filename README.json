@@ -112,6 +112,48 @@
           "children": [
             {
               "node_type": "item",
+              "title": "Zelo - https://github.com/JinPen-G/Zelo",
+              "description": "JinPen-G/Zelo",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Zelo OS is an open-source, multi-tenant Business OS foundation for interoperable Business Cores and AI-native applications. TypeScript, NestJS, React and Prisma. AI Native and MCP are optional. 开源多租户 Business OS 底座。",
+                "homepage": "https://jinpen-g.github.io/Zelo-website/",
+                "id": 1332293015,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-12-01T08:40:50Z",
+                "open_issues": 3,
+                "owner": "JinPen-G",
+                "repo": "Zelo",
+                "stars": 43,
+                "topics": [
+                  "admin-dashboard",
+                  "ai-agents",
+                  "ai-native",
+                  "b2b-saas",
+                  "boilerplate",
+                  "business-os",
+                  "enterprise-saas",
+                  "mcp",
+                  "mcp-server",
+                  "modular-monolith",
+                  "multi-tenant",
+                  "nestjs",
+                  "nodejs",
+                  "plugin-system",
+                  "prisma",
+                  "rbac",
+                  "react",
+                  "saas",
+                  "saas-boilerplate",
+                  "typescript"
+                ]
+              },
+              "first_seen": "2026-12-01T08:59:48.959Z"
+            },
+            {
+              "node_type": "item",
               "title": "SaaS Starter - https://github.com/sayahweb2-png/saas-starter-lite",
               "description": "sayahweb2-png/saas-starter-lite",
               "children": [],
@@ -215,7 +257,7 @@
                 "open_issues": 13,
                 "owner": "kriasoft",
                 "repo": "react-starter-kit",
-                "stars": 23728,
+                "stars": 23731,
                 "topics": [
                   "better-auth",
                   "boilerplate",
@@ -254,10 +296,10 @@
                 "language": "MDX",
                 "license": "MIT",
                 "last_commit": "2026-11-25T16:33:36Z",
-                "open_issues": 104,
+                "open_issues": 103,
                 "owner": "wasp-lang",
                 "repo": "open-saas",
-                "stars": 16508,
+                "stars": 16518,
                 "topics": [
                   "ai",
                   "authentication",
@@ -299,7 +341,7 @@
                 "open_issues": 51,
                 "owner": "boxyhq",
                 "repo": "saas-starter-kit",
-                "stars": 4973,
+                "stars": 4972,
                 "topics": [
                   "boilerplate",
                   "boilerplates",
@@ -338,7 +380,7 @@
                 "open_issues": 19,
                 "owner": "async-labs",
                 "repo": "saas",
-                "stars": 4536,
+                "stars": 4534,
                 "topics": [
                   "aws-s3",
                   "aws-ses",
@@ -378,7 +420,7 @@
                 "open_issues": 74,
                 "owner": "juicycleff",
                 "repo": "ultimate-backend",
-                "stars": 2908,
+                "stars": 2907,
                 "topics": [
                   "apollo-federation",
                   "backend",
@@ -711,6 +753,37 @@
                 "topics": []
               },
               "first_seen": "2026-08-29T02:19:34.117Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Telegram Stars Bot Boilerplate - https://github.com/kraiwen23/telegram-stars-bot-boilerplate",
+              "description": "kraiwen23/telegram-stars-bot-boilerplate",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Production-ready Telegram bot boilerplate with Telegram Stars payments (invoices, subscriptions, refunds) on Cloudflare Workers + D1. MIT.",
+                "homepage": "https://crypto-alerts-bot.pages.dev/",
+                "id": 1474832563,
+                "language": "JavaScript",
+                "license": "MIT",
+                "last_commit": "2026-11-30T12:25:06Z",
+                "open_issues": 0,
+                "owner": "kraiwen23",
+                "repo": "telegram-stars-bot-boilerplate",
+                "stars": 0,
+                "topics": [
+                  "boilerplate",
+                  "cloudflare-d1",
+                  "cloudflare-workers",
+                  "javascript",
+                  "payments",
+                  "serverless",
+                  "telegram-bot",
+                  "telegram-stars",
+                  "template"
+                ]
+              },
+              "first_seen": "2026-12-01T08:59:48.959Z"
             }
           ],
           "description": null,
@@ -785,8 +858,8 @@
                 "id": 281769216,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-19T23:40:54Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T06:14:35Z",
+                "open_issues": 5,
                 "owner": "ixartz",
                 "repo": "Next-js-Boilerplate",
                 "stars": 13101,
@@ -831,7 +904,7 @@
                 "open_issues": 0,
                 "owner": "vercel",
                 "repo": "nextjs-subscription-payments",
-                "stars": 7703,
+                "stars": 7700,
                 "topics": [
                   "nextjs-starter",
                   "stripe-checkout",
@@ -888,7 +961,7 @@
                 "open_issues": 5,
                 "owner": "velobase",
                 "repo": "velobase-harness",
-                "stars": 624,
+                "stars": 625,
                 "topics": [
                   "ai-agent",
                   "ai-saas",
@@ -1044,8 +1117,8 @@
                 "id": 1106969588,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T11:15:23Z",
-                "open_issues": 18,
+                "last_commit": "2026-12-01T08:03:01Z",
+                "open_issues": 19,
                 "owner": "Nebutra",
                 "repo": "Nebutra-Sailor",
                 "stars": 5,
@@ -1081,17 +1154,28 @@
               "children": [],
               "repo_info": {
                 "archived": false,
-                "description": null,
+                "description": "TypeScript framework where one endpoint definition becomes web UI, CLI command, MCP tool and AI tool. Self-hostable. Powers unbottled.ai, the uncensored multi-model AI platform.",
                 "homepage": "https://unbottled.ai",
                 "id": 952937903,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-30T00:54:35Z",
+                "last_commit": "2026-12-01T08:59:37Z",
                 "open_issues": 0,
                 "owner": "techfreaque",
                 "repo": "next-vibe",
                 "stars": 4,
-                "topics": []
+                "topics": [
+                  "ai-chat",
+                  "bun",
+                  "drizzle",
+                  "llm",
+                  "mcp",
+                  "mcp-server",
+                  "nextjs",
+                  "self-hosted",
+                  "typescript",
+                  "uncensored"
+                ]
               },
               "first_seen": "2026-11-21T00:52:38.754Z"
             },
@@ -1267,6 +1351,38 @@
                 ]
               },
               "first_seen": "2026-11-12T01:35:04.251Z"
+            },
+            {
+              "node_type": "item",
+              "title": "next-vibe - https://github.com/techfreaque/next-vibe",
+              "description": "techfreaque/next-vibe",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "TypeScript framework where one endpoint definition becomes web UI, CLI command, MCP tool and AI tool. Self-hostable. Powers unbottled.ai, the uncensored multi-model AI platform.",
+                "homepage": "https://unbottled.ai",
+                "id": 952937903,
+                "language": "TypeScript",
+                "license": "MIT",
+                "last_commit": "2026-12-01T08:59:37Z",
+                "open_issues": 0,
+                "owner": "techfreaque",
+                "repo": "next-vibe",
+                "stars": 4,
+                "topics": [
+                  "ai-chat",
+                  "bun",
+                  "drizzle",
+                  "llm",
+                  "mcp",
+                  "mcp-server",
+                  "nextjs",
+                  "self-hosted",
+                  "typescript",
+                  "uncensored"
+                ]
+              },
+              "first_seen": "2026-11-21T00:52:38.754Z"
             }
           ],
           "description": null,
@@ -1488,7 +1604,7 @@
                 "open_issues": 274,
                 "owner": "dpgaspar",
                 "repo": "Flask-AppBuilder",
-                "stars": 4958,
+                "stars": 4960,
                 "topics": [
                   "authentication",
                   "crud",
@@ -1760,7 +1876,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:29:08.899Z",
+    "last_updated": "2026-12-01T08:59:48.959Z",
     "original_repository_info": {
       "archived": false,
       "description": "List of SaaS boilerplates (starter kits)",
@@ -1768,14 +1884,14 @@
       "id": 371328045,
       "language": null,
       "license": null,
-      "last_commit": "2026-11-20T09:59:56Z",
-      "open_issues": 9,
+      "last_commit": "2026-11-30T10:36:33Z",
+      "open_issues": 1,
       "owner": "xcomptek",
       "repo": "awesome-saas-boilerplates",
       "stars": 3089,
       "topics": []
     },
-    "original_repository_sha": "d7aa27d1e55b1abcb5717e06380fb2755f69fa1c",
+    "original_repository_sha": "c1fcc4921d4773ccbd7e1bc158883017b6933ecb",
     "enhanced_repository": "enhansome/enhansome-saas-boilerplates",
     "enhanced_repository_description": null,
     "title": "Awesome JVM with stars"
